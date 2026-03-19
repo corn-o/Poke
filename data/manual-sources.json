@@ -1,0 +1,24 @@
+[
+  {
+    "slug": "perfect-order",
+    "name": "Mega Evolution — Perfect Order",
+    "releaseDate": "2026-03-27",
+    "series": "Scarlet & Violet",
+    "description": "PokéBeach, Pokemon.com, and the official press schedule list Mega Evolution — Perfect Order as a major March 2026 Pokémon TCG release.",
+    "pokebeachUrl": "https://www.pokebeach.com/2026/03/perfect-order-set-guide-full-set-list-product-lineup-store-promotions-and-more",
+    "pokemonUrl": "https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-march-2026",
+    "pressUrl": "https://press.pokemon.com/en/Items/Schedule?period=All",
+    "image": "https://www.pokebeach.com/news/2026/03/perfect-order-booster-pack-art.jpg"
+  },
+  {
+    "slug": "chaos-rising",
+    "name": "Mega Evolution — Chaos Rising",
+    "releaseDate": "2026-05-22",
+    "series": "Scarlet & Violet",
+    "description": "PokeGuardian lists Mega Evolution — Chaos Rising as an upcoming set following Perfect Order.",
+    "pokebeachUrl": "https://www.pokebeach.com",
+    "pokemonUrl": "https://press.pokemon.com/en/Items/Schedule?period=All",
+    "pressUrl": "https://press.pokemon.com/en/Items/Schedule?period=All",
+    "image": "https://images.pokemontcg.io/sv8/logo.png"
+  }
+]
