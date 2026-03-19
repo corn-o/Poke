@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-03-19T00:00:00.000Z",
+  "sets": [
+    {
+      "slug": "perfect-order",
+      "name": "Mega Evolution — Perfect Order",
+      "releaseDate": "2026-03-27",
+      "series": "Scarlet & Violet",
+      "description": "PokéBeach, Pokemon.com, and the official press schedule list Mega Evolution — Perfect Order as a major March 2026 Pokémon TCG release.",
+      "image": "https://www.pokebeach.com/news/2026/03/perfect-order-booster-pack-art.jpg",
+      "products": [
+        { "name": "Elite Trainer Box", "category": "Elite Trainer Box" },
+        { "name": "Booster Bundle", "category": "Booster Bundle" },
+        { "name": "Build & Battle Box", "category": "Build & Battle Box" }
+      ],
+      "cards": [],
+      "sources": [
+        {
+          "label": "PokéBeach",
+          "url": "https://www.pokebeach.com/2026/03/perfect-order-set-guide-full-set-list-product-lineup-store-promotions-and-more",
+          "confidence": "community",
+          "notes": "Primary community article for product lineup and set guide."
+        },
+        {
+          "label": "Pokemon.com",
+          "url": "https://www.pokemon.com/us/pokemon-news/check-out-every-pokemon-tcg-product-release-in-march-2026",
+          "confidence": "official",
+          "notes": "Official March 2026 release roundup."
+        },
+        {
+          "label": "Pokemon Press",
+          "url": "https://press.pokemon.com/en/Items/Schedule?period=All",
+          "confidence": "official",
+          "notes": "Official release schedule reference."
+        }
+      ]
+    },
+    {
+      "slug": "chaos-rising",
+      "name": "Mega Evolution — Chaos Rising",
+      "releaseDate": "2026-05-22",
+      "series": "Scarlet & Violet",
+      "description": "Tracked as a follow-up upcoming set while awaiting fuller structured card data from the public APIs.",
+      "image": "https://images.pokemontcg.io/sv8/logo.png",
+      "products": [],
+      "cards": [],
+      "sources": [
+        {
+          "label": "Pokemon Press",
+          "url": "https://press.pokemon.com/en/Items/Schedule?period=All",
+          "confidence": "official",
+          "notes": "Official release schedule reference."
+        }
+      ]
+    }
+  ]
+}
